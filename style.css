@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+} 
+
+button{
+    border: none;
+}
+
+
+header {
+    width: 100%;
+}
+
+header > nav {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+
+header>nav>div {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px
+}
+
+header > ul {
+    display: flex;
+    font-family: "Montserrat", sans-serif;
+    list-style-type: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 80px;
+    gap: 65px;
+}
+
+ 
+.banner-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 40px 150px;
+    background: url("./public/image/gul.png") no-repeat center/cover;
+
+}
+
+.banner-text{
+    margin: 43px 0 43px 81px;
+}
+.banner-text h2 {
+    font-size: 40px;
+}
+
+.banner-text button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #EFEFEF;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transform: 0.3s;
+}
+.banner-text button:hover{
+    background: #000;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.wrapper{
+    display: flex;
+    margin: 40px 140px 80px 140px;
+    gap:40px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.card-wrapper{
+    width: 50%;
+    padding: 20px;
+    height: 221px;
+    border-radius: 8px;
+    background: url("./public/image/Block1.png") no-repeat center/cover;
+}
+.block-wrapper{
+    width: 50%;
+    padding: 20px;
+    height: 221px;
+    border-radius: 8px;
+    background: url("./public/image/Block2.png") no-repeat center/cover;
+}
+.card-text button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #EFEFEF;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.card-text button:hover{
+    background: #000;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.block-text button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #EFEFEF;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.block-text button:hover{
+    background: #000;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-text{
+    margin: 43px 0 43px 81px;
+}
+.block-text{
+    margin: 43px 0 43px 81px;
+}
+p{
+    margin-top: 10px;
+}
